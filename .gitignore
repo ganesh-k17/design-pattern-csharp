@@ -1,0 +1,48 @@
+# create .gitignore file
+# Ignore .net build files
+bin/
+obj/
+# Ignore user-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+# Ignore temporary files
+*.tmp
+*.log
+# Ignore IDE specific files 
+.vs/
+.idea/
+*.iml
+# Ignore package files
+*.nupkg
+packages/
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+# Ignore environment files
+.env
+.env.local
+.env.*.local
+# Ignore coverage files
+coverage/
+coverage-final.json
+.nyc_output/
+*.lcov
+# Ignore dependency directories
+node_modules/
+vendor/
+# Ignore build output
+dist/
+build/
+out/
+# Ignore lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+# Ignore compiled files
+*.class
+*.dll
+*.exe
+*.obj
+*.so
